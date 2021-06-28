@@ -4,4 +4,8 @@ Please kindly check the following wiki pages to see how to use and how these scr
 **1. Search the country code in Database<br>**
 Country code is required value that let system know which country you want to search<br><br>
 **2. Search the Passport Power Index by Country<br>**
-Use country code to search the passport power index of different country<br>
+Use country code to search the passport power index of different country<br><br>
+**3. Link the Country Code and Passport Power Index Search<br>**
+The script that search the country code first then use country code to search the passport power index.<br><br>
+**4. Do the Passport Power Index Comparison between different Countries<br>**
+Pick the passport index of different countries to do the comparison<br><br>
